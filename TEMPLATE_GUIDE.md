@@ -177,8 +177,8 @@ instantiation test (Section C).
 ### Smoke-test an instantiation
 
 ```powershell
-.uild	est.ps1                                   # both modes: React and None
-.uild	est.ps1 -ClientFramework None             # one mode only
+.\build\test.ps1                                   # both modes: React and None
+.\build\test.ps1 -ClientFramework None             # one mode only
 ```
 
 It installs this folder into a private template registry (`--debug:custom-hive`, so the package
