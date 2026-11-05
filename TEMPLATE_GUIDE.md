@@ -33,7 +33,7 @@ SQLite / SQL Server options — those were removed). The only option is the clie
 ### Prerequisites
 
 - .NET SDK **10.0.403+** (see `global.json`)
-- Node.js **24+** and npm (React mode only)
+- Node.js **26+** and npm (React mode only)
 - Docker / a container runtime (Aspire launches the Postgres + pgAdmin containers)
 
 ### 1. Install the template locally
